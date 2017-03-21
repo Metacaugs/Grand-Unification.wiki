@@ -1,0 +1,3 @@
+Peeragogy is a flexible framework of techniques for peer learning and peer knowledge production. Whereas pedagogy deals with the transmission of knowledge from teachers to students, peeragogy is what people use to produce and apply knowledge together.
+
+Theory, patterns and applications can be found in the [Peeragogy Handbook](http://peeragogy.github.io/) which is itself a GitHub-based project along the lines of the Peeragogy-principles. 
