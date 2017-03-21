@@ -17,7 +17,7 @@
 # O
 # P
 # Q
-[[Qiark]]
+[[QIARK]]
 # R
 # S
 # T
