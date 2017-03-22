@@ -1,0 +1,1 @@
+GitHub is how people build software. [They claim](https://github.com/about) to support a community where more than 20 million people learn, share, and work together to build software.
