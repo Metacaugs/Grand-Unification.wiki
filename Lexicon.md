@@ -7,8 +7,8 @@
 # E
 # F
 # G
--[[GitHub]]
--[[Gitter]]
+[[GitHub]]
+[[Gitter]]
 # H
 # I
 # J
