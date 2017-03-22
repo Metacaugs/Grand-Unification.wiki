@@ -22,6 +22,7 @@
 # R
 # S
 # T
+[[Teal Paradigm]]
 # U
 # V
 # W
